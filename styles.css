@@ -1,0 +1,210 @@
+body{
+     background-image: url("gif.gif");
+  color:white;
+  background-size: cover;
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+  padding-top: 80px;
+  padding-left: 20px;
+  box-sizing: border-box;
+ 
+}
+
+
+html, body{
+  height: 100%;
+  margin:0;
+}
+
+.btn{
+  padding: 7px 20px;
+  border: 2px solid gray;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.979);
+  font-family: "Orbitron", sans-serif;
+
+}
+
+.y{
+  border-bottom: 3px solid white;
+
+}
+
+p{
+    margin-top: 200px;
+}
+
+ul{
+position: fixed;
+top: 20px;
+left:20px;
+list-style-type: none;
+padding: 0;
+margin:0;
+z-index: 1000;
+
+}
+
+li{
+   display: inline-block;
+   margin-right:5px;
+   padding:10px 15px;
+   font-size:0.9rem;
+   color:rgba(255, 255, 255, 0.979);
+   text-decoration: none;
+   cursor:printer;
+   border-bottom: 2px solid transparent;
+   transition: all 0.25s ease;
+   text-transform: uppercase;
+   letter-spacing: 0.5px;
+   font-size: 0.85rem;
+
+}
+
+button:hover,li:hover {
+  color: black;
+  border-bottom: 2px solid #00ffff;
+  background-color: lightgray;
+}
+
+li:not(:last-child) {
+  border-right: 1px solid rgba(255, 255, 255, 0.979);
+}
+
+.menu{
+    position: fixed;
+    top:20px;
+    left:20px;
+    list-style-type: none;
+    padding: 0;
+    margin:0;
+    z-index: 1000;
+
+}
+
+.menu > li{
+display: inline-block;
+margin-right:5px;
+padding: 10px 15px;
+font-size:0.9rem;
+color:rgba(255, 255, 255, 0.979);
+cursor: pointer;
+border-bottom: 2px solid transparent;
+transition: all 0.25s ease;
+position: relative;
+
+}
+
+.submenu {
+  position:absolute;
+  top:100%;
+  left:0;
+  background-color: black;
+  min-width: 200px;
+  list-style-type: none;
+  padding:10px 0;
+  margin:0;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px gray;
+  backdrop-filter: blur(10px);
+  border:1px solid lightgray;
+  opacity:0;
+  visibility: hidden;
+  transform:translateY(-10px);
+  transition:all 0.3s ease;
+  z-index: 1001;
+
+}
+
+.submenu li {
+display: block;
+margin: 0;
+padding: 12px 20px;
+font-size:0.85rem;
+color:rgba(255, 255, 255, 0.979);
+border-bottom: 1px solid rgba(255, 255, 255, 0.979);
+transition:all 0.2s ease;
+cursor:pointer;
+
+}
+
+.submenu li:last-child{
+  border-bottom: none;
+}
+
+.menu > li:hover .submenu{
+  opacity:1;
+  visibility: visible;
+  transform:translateY(0);
+}
+
+.submenu li:hover {
+  background-color: cyan tint;
+  color:#00ffff;
+  padding-left: 25px;
+  border-left: 3px solid #00ffff;
+  text-shadow:
+  0 0 5px rgba(0, 255, 255, 0.8),
+  0 0 10px rgba(0, 255, 255, 0.6),
+  0 0 20px rgba(0, 255, 255, 0.4);
+  box-shadow: 
+  0 0 10px rgba(0, 255, 255, 0.3)
+  inset 0 0 10px rgba(0, 255, 255, 0.1);
+  border-left: 3px solid #00ffff;
+  padding-left: 25px;
+  transform: translateX(5px);
+}
+
+.submenu li {
+  opacity:0;
+  transform:translateX(-10px);
+  transition:all 0.3s ease;
+}
+
+.menu > li:hover .submenu li{
+  opacity:1;
+  transform:translateX(0);
+}
+
+.submenu li:nth-child(1) {transition-delay: 0.05s;}
+.submenu li:nth-child(2) {transition-delay: 0.1s;}
+.submenu li:nth-child(3) {transition-delay: 0.15s;}
+.submenu li:nth-child(4) {transition-delay: 0.2s;}
+.submenu li:nth-child(5) {transition-delay: 0.25s;}
+.submenu li:nth-child(6) {transition-delay: 0.3s;}
+.submenu li:nth-child(7) {transition-delay: 0.35s;}
+.submenu li:nth-child(8) {transition-delay: 0.4s;}
+
+.submenu:hover{
+  opacity:1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.menu > li:hover {
+  border-bottom-color: aqua;
+  box-shadow: 0 5px 20px lightgray;
+}
+
+@keyframes pulseGlow {
+    0%, 100% {
+        text-shadow: 
+            0 0 5px rgba(0, 255, 255, 0.8),
+            0 0 10px rgba(0, 255, 255, 0.6);
+        box-shadow: 
+            0 0 10px rgba(0, 255, 255, 0.3),
+            inset 0 0 10px rgba(0, 255, 255, 0.1);
+    }
+    50% {
+        text-shadow: 
+            0 0 10px rgba(0, 255, 255, 1),
+            0 0 20px rgba(0, 255, 255, 0.8),
+            0 0 30px rgba(0, 255, 255, 0.6);
+        box-shadow: 
+            0 0 20px rgba(0, 255, 255, 0.5),
+            inset 0 0 15px rgba(0, 255, 255, 0.2);
+    }
+  }
+
+.submenu li:hover {
+    animation: pulseGlow 1.5s ease-in-out infinite;
+}
